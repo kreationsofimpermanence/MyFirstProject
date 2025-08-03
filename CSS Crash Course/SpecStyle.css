@@ -1,0 +1,18 @@
+.red {color: red;}
+.blue {color:blue;}
+
+p{color: black;}
+/*even though this p tag comes after the red&blue we don't see black
+because classes have a higher weight than a regular p tag*/
+
+#title{
+    font-weight:bold;
+    color:red;
+}
+
+#title{
+    font-weight:bold;
+    color:purple;
+}
+/*since the id has more priority than classes the paragraph is red/bold
+but the 2nd id then changes it to purple since they're both ids and that one is last*/
